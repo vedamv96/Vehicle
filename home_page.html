@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOMEPAGE</title> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"/>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+::selection {
+  color: #FFFFFF;
+  background: #00203F;
+}
+body {
+  background-color: #F1F1F1;
+}
+nav {
+  position: fixed;
+  background: #00203F;
+  width: 100%;
+  padding: 10px 0;
+  z-index: 12;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+nav .menu {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.menu .logo a {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 35px;
+  font-weight: 600;
+}
+.menu ul {
+  display: inline-flex;
+}
+.menu ul li {
+  list-style: none;
+  margin-left: 7px;
+}
+.menu ul li:first-child {
+  margin-left: 0px;
+}
+.menu ul li a {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+.menu ul li a:hover {
+  background: #FF6F3C;
+  color: #FFFFFF;
+}
+.img {
+  background: url('C:/Users/vedav/Downloads/luxurious-car-parked-highway-with-illuminated-headlight-sunset.jpg') no-repeat;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.img::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: url('C:/Users/vedav/Downloads/luxurious-car-parked-highway-with-illuminated-headlight-sunset.jpg') no-repeat;
+  background-size: cover;
+  background-position: center;
+  filter: blur(6px);
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.center {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  padding: 0 20px;
+  text-align: center;
+  z-index: 2; 
+}
+
+.center .title {
+  color: #FFFFFF;
+  font-size: 55px;
+  font-weight: 600;
+}
+
+.center .sub_title {
+  color: #FFFFFF;
+  font-size: 52px;
+  font-weight: 600;
+}
+
+.center .btns {
+  margin-top: 20px;
+}
+
+.center .btns button {
+  height: 55px;
+  width: 170px;
+  border-radius: 5px;
+  border: none;
+  margin: 0 10px;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 0 10px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.center .btns button:first-child {
+  color: #FFFFFF;
+  background: none;
+  border: 2px solid #FFFFFF;
+}
+
+.center .btns button:first-child:hover {
+  background: #FF6F3C;
+  color: #FFFFFF;
+  border: 2px solid #FF6F3C;
+}
+
+.center .btns button:last-child {
+  background: #FF6F3C;
+  color: #FFFFFF;
+  border: 2px solid #FF6F3C;
+}
+
+.center .btns button:last-child:hover {
+  background: #00203F;
+  color: #FFFFFF;
+  border: 2px solid #00203F;
+}
+.about {
+            background: #fff; 
+            color: #000;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 50px auto;
+            max-width: 1200px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+            border: 2px solid #00203F;
+        }
+
+        .about h2 {
+            font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%; 
+    margin-bottom: 20px;
+    color:#00203F;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .about img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+
+        .about .btn {
+            display: inline-block;
+            background: #FF6F3C; 
+            color: #fff; 
+            padding: 15px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .about .btn:hover {
+            background: #1f4368; 
+        }
+        .about .resize{
+            width:200px;
+            height:auto;
+        }
+        .charts {
+    background: #fff; 
+    padding: 40px 10px;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    border: 2px solid #00203F;
+    display: flex; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+}
+
+.charts h2 {
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%; 
+    margin-bottom: 20px;
+    color:#00203F;
+}
+
+.chart-container {
+    flex: 1; 
+    margin: 0 10px;
+    min-width: 300px;
+    height: 400px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    border: 2px solid #00203F;
+}
+
+.grid-item {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.grid-container h1{
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%; 
+    margin-bottom: 20px;
+    color:#00203F;
+
+}
+.grid-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.grid-item .info {
+    padding: 15px;
+}
+
+.grid-item .info h3 {
+    font-size: 20px;
+    color: #00203F;
+    margin-bottom: 10px;
+}
+
+.grid-item .info p {
+    font-size: 16px;
+    color: #666;
+}
+
+.grid-item .info a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    color: #FF6F3C;
+    border: 1px solid #FF6F3C;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.grid-item .info a:hover {
+    background: #FF6F3C;
+    color: #fff;
+}
+.media-icons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    padding-top: 200px;
+}
+
+.media-icons a{
+    position:relative;
+    color:#003366;
+    font-size: 25px;
+    transition:0.3s;
+    transition-property: transform;
+}
+ .media-icons a:not(:last-child){
+    margin-right: 60px;
+ }
+ .media-icons a:hover{
+    transform:scale(1.5);
+ }
+ #contact {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #fff;
+}
+
+
+#contact a {
+    text-decoration: none;
+    color: #fff;
+    margin: 0 15px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+#contact a i {
+    font-size: 2em;
+    padding: 15px;
+    border-radius: 50%;
+    background-color: #003366;
+    transition: background-color 0.3s ease;
+}
+
+#contact a:hover i {
+    background-color: #003366;
+    transform: scale(1.1);
+}
+.feedback {
+    background: #f9f9f9;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid #00203F;
+
+}
+
+.feedback-container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.feedback h2 {
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f4368;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    color: #1f4368;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #adadad;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+input[type="submit"] {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #FF6F3C;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: #1f4368;
+}
+
+</style>  
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="menu">
+      <div class="logo">
+        <a href="#">CarPredict</a>
+      </div>
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Services">Services</a></li>
+        <li><a href="#Contact">Contact</a></li>
+        <li><a href="#Feedback">Feedback</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div id="Home" class="img"></div>
+  <div class="center">
+    <div class="title">Accurate Car Predictions</div>
+    <div class="sub_title">Using Advanced Machine Learning</div>
+    <div class="btns">
+      <button id="Services">USED CARS</a></button>
+      <button><a href="D:/project_new/prediction_page.html" style="text-decoration:none; color: inherit;">PREDICT PRICE</a></button>
+    </div>
+  </div>
+  <section id="About" class="about">
+    <h2>ABOUT US</h2>
+    <img src='C:/Users/vedav/Downloads/179672-OWWWU6-249-removebg-preview.png' alt="Team Photo" class="resize">
+    <p>
+        Welcome to Old Car Prediction, your trusted partner for estimating the value of classic and vintage cars. Our goal is to provide reliable predictions for old car prices, helping enthusiasts and collectors make well-informed decisions.
+    </p>
+    <p>
+        Using sophisticated algorithms and a rich database of historical data, we analyze various factors such as make, model, year, and condition to give you accurate price predictions for old cars. Our commitment is to offer transparency and precision in our estimates.
+    </p>
+    <a href="#contact" class="btn">Contact Us</a>
+</section>
+<section class="charts">
+    <h2>PRICE TRENDS AND DATA VISUALIZATION</h2>
+    <div class="chart-container">
+        <canvas id="priceTrendChart"></canvas>
+    </div>
+    <div class="chart-container">
+        <canvas id="featureComparisonChart"></canvas>
+    </div>
+</section>
+    <script>
+        var ctx1 = document.getElementById('priceTrendChart').getContext('2d');
+        var priceTrendChart = new Chart(ctx1, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
+                datasets: [{
+                    label: 'Price Trend',
+                    data: [20000, 22000, 21000, 23000, 24000, 25000, 26000],
+                    borderColor: '#FF6F3C',
+                    backgroundColor: 'rgba(255, 111, 60, 0.2)',
+                    borderWidth: 2,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    x: {
+                        beginAtZero: true
+                    },
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+        var ctx2 = document.getElementById('featureComparisonChart').getContext('2d');
+        var featureComparisonChart = new Chart(ctx2, {
+            type: 'bar',
+            data: {
+                labels: ['Feature A', 'Feature B', 'Feature C', 'Feature D'],
+                datasets: [{
+                    label: 'Feature Comparison',
+                    data: [40, 60, 55, 70],
+                    backgroundColor: '#1f4368',
+                    borderColor: '#1f4368',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    x: {
+                        beginAtZero: true
+                    },
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+    
+    <section id="Services" class="grid-container">
+        <h1>USED CARS</h1>
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/red-sedan-car-isolated-white-vector.png' alt="Car Image 1">
+            <div class="info">
+                <h3>2015 Honda Civic</h3>
+                <p>Mileage: 50,000 km | Price: $15,000</p>
+                <a href="tel:+123456789">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/white-hatchback-car-isolated-white-vector.png' alt="Car Image 2">
+            <div class="info">
+                <h3>2018 Toyota Camry</h3>
+                <p>Mileage: 30,000 km | Price: $20,000</p>
+                <a href="tel:+987654321">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/3d-car-with-minimal-background.png' alt="Car Image 3">
+            <div class="info">
+                <h3>2016 Ford Mustang</h3>
+                <p>Mileage: 45,000 km | Price: $22,000</p>
+                <a href="tel:+192837465">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/yellow-car-gas-station.png' alt="Car Image 4">
+            <div class="info">
+                <h3>2017 BMW 3 Series</h3>
+                <p>Mileage: 40,000 km | Price: $25,000</p>
+                <a href="tel:+564738291">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/3d-car-city-street.png' alt="Car Image 5">
+            <div class="info">
+                <h3>2019 Audi A4</h3>
+                <p>Mileage: 20,000 km | Price: $30,000</p>
+                <a href="tel:+678901234">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/grey-sport-car.png' alt="Car Image 6">
+            <div class="info">
+                <h3>2020 Mercedes-Benz C-Class</h3>
+                <p>Mileage: 10,000 km | Price: $35,000</p>
+                <a href="tel:+345678901">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/aleksandr-sydorov-qWSRT63c8QI-unsplash-removebg-preview.png' alt="Car Image 7">
+            <div class="info">
+                <h3>2014 Subaru Outback</h3>
+                <p>Mileage: 60,000 km | Price: $18,000</p>
+                <a href="tel:+456789012">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/rafael-campos-qgnn2lM9zEw-unsplash-removebg-preview.png' alt="Car Image 8">
+            <div class="info">
+                <h3>2015 Chevrolet Malibu</h3>
+                <p>Mileage: 55,000 km | Price: $16,000</p>
+                <a href="tel:+567890123">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/bart-ter-haar-_IvRR1ZB53c-unsplash-removebg-preview.png' alt="Car Image 9">
+            <div class="info">
+                <h3>2018 Hyundai Elantra</h3>
+                <p>Mileage: 25,000 km | Price: $17,500</p>
+                <a href="tel:+678901234">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/silver-luxury-sport-car-port.png' alt="Car Image 10">
+            <div class="info">
+                <h3>2017 Nissan Altima</h3>
+                <p>Mileage: 35,000 km | Price: $19,000</p>
+                <a href="tel:+789012345">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/roman-grachev-BkPTNIP3h8A-unsplash-removebg-preview.png' alt="Car Image 11">
+            <div class="info">
+                <h3>2016 Kia Optima</h3>
+                <p>Mileage: 40,000 km | Price: $18,500</p>
+                <a href="tel:+890123456">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/3d-car-with-minimal-background (1).png' alt="Car Image 12">
+            <div class="info">
+                <h3>2019 Volkswagen Jetta</h3>
+                <p>Mileage: 15,000 km | Price: $22,500</p>
+                <a href="tel:+901234567">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/green-sedan-car-isolated-white-vector.png' alt="Car Image 13">
+            <div class="info">
+                <h3>2018 Mazda 6</h3>
+                <p>Mileage: 30,000 km | Price: $21,000</p>
+                <a href="tel:+123456780">Contact Dealer</a>
+            </div>
+        </div>
+    
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/low-angle-white-modern-car-outdoors.png' alt="Car Image 14">
+            <div class="info">
+                <h3>2015 Jeep Grand Cherokee</h3>
+                <p>Mileage: 50,000 km | Price: $24,000</p>
+                <a href="tel:+234567891">Contact Dealer</a>
+            </div>
+        </div>
+        <div class="grid-item">
+            <img src='C:/Users/vedav/Downloads/all-terrain-car.png' alt="Car Image 17">
+            <div class="info">
+                <h3>2018 Volkswagen Tiguan</h3>
+                <p>Mileage: 30,000 km | Price: $22,000</p>
+                <a href="tel:+567890123">Contact Dealer</a>
+            </div>
+        </div>
+    </section>
+    <section id="Feedback" class="feedback">
+    <div class="feedback-container">
+        <h2>We Value Your Feedback</h2>
+        <form action="/submit-feedback" method="POST">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Feedback:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </div>
+</section>
+
+    <footer>
+        <div  class="media-icons" id="contact">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+    
+</body>
+</html>
